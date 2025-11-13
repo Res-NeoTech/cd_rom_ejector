@@ -1,0 +1,14 @@
+[package]
+name = "cd_rom_ejector"
+version = "1.0.0"
+edition = "2024"
+
+[dependencies.windows]
+version = "0.60.0"
+features = [
+    "Win32_Foundation",
+    "Win32_Storage_FileSystem",
+    "Win32_System_IO",
+    "Win32_Security",   # Needed for CreateFileW
+    "Win32_System_Ioctl" # Needed for IOCTL_STORAGE_EJECT_MEDIA
+]
